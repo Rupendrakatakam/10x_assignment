@@ -1,0 +1,40 @@
+# Virtual Environment
+/perception/
+venv/
+env/
+ENV/
+bin/
+lib/
+lib64/
+include/
+share/
+
+# Python: Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDEs and editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Project specific results/outputs
+src/face_measurements.csv
+src/rotation_axis.txt
+visualizations/
+src/visualizations/
+
+# ROS2/Rosbag (Large data files - optional to track)
+# src/depth.db3
+# src/metadata.yaml
